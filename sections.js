@@ -58,7 +58,8 @@ window.SPCX_SEC = {
     ['7 Oct 2026', 'Operations', 'Ship 40 arrived at the Port of Brownsville aboard the heavy-lift vessel Forte, 75 days after its Indian Ocean splashdown: the first flown Starship to return to Texas.', 'Corpus Christi Caller-Times, 9 Oct 2026 https://www.caller.com/story/news/local/texas/2026/10/09/spacex-starship-ship-40-recovered-starbase-port/92167239007/']
   ],
   next: [
-    ['29 Nov 2026', 'Falcon 9 USSF-380 from Vandenberg, 8:39 p.m. PT 28 Nov (12:39 SGT 29 Nov; backup 29 Nov 6:26 p.m. PT), and Falcon 9 Cygnus NG-25 to the ISS from SLC-40, 10:40 a.m. ET (23:40 SGT 29 Nov) (SpaceX launch pages)'],
+    ['30 Nov 2026', 'Falcon 9 USSF-380 (Space Force Space Data Network) from Vandenberg after a 28 Nov scrub: 8:22 p.m. PT 29 Nov (12:22 SGT 30 Nov; backup 7:57 p.m. PT 30 Nov) (SpaceX launch page)'],
+    ['1 Dec 2026', 'Cygnus NG-25 (launched on Falcon 9, 29 Nov) due to be captured at the ISS about 2:35 a.m. ET (15:35 SGT 1 Dec) (NASA)'],
     ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
     ['8 Dec 2026', 'Lock-up: 180-day expiry, up to 797.6m Class A shares become eligible to sell (424(b)(4) schedule; first session to trade them per trackers may be 9 Dec)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
