@@ -58,7 +58,8 @@ window.SPCX_SEC = {
     ['7 Oct 2026', 'Operations', 'Ship 40 arrived at the Port of Brownsville aboard the heavy-lift vessel Forte, 75 days after its Indian Ocean splashdown: the first flown Starship to return to Texas.', 'Corpus Christi Caller-Times, 9 Oct 2026 https://www.caller.com/story/news/local/texas/2026/10/09/spacex-starship-ship-40-recovered-starbase-port/92167239007/']
   ],
   next: [
-    ['1 Dec 2026', 'Cygnus NG-25 (launched on Falcon 9, 29 Nov) due to be captured at the ISS about 2:35 a.m. ET (15:35 SGT 1 Dec) (NASA)'],
+    ['4 Dec 2026', 'Falcon 9 NROL-132 (National Reconnaissance Office) from Vandenberg SLC-4E: Thursday 3 Dec 12:16 p.m. PT (04:16 SGT 4 Dec), backup 4 Dec (SpaceX)'],
+    ['4 Dec 2026', 'Falcon 9 MDA CHORUS (MDA Space radar satellites, with ICEYE and SEOPS rideshares) from Cape Canaveral SLC-40, window 7:55 a.m. ET (20:55 SGT 4 Dec), backup 5 Dec (SpaceX)'],
     ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
     ['8 Dec 2026', 'Lock-up: 180-day expiry, up to 797.6m Class A shares become eligible to sell (424(b)(4) schedule; first session to trade them per trackers may be 9 Dec)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
@@ -70,8 +71,6 @@ window.SPCX_SEC = {
     ['Dec 2026', 'Shotwell gift shares (initial tranche of 2m+ pledged) due to be distributed to children\'s Trump accounts; watch for a Form 4 gift filing'],
     ['9 Dec 2026', 'Cochise County Planning & Zoning hearing on SpaceX Arizona AI campus special-use request (Willcox area; up to ~6 GW; SpaceX puts the campus at roughly US$50bn, 12 Nov). Arizona AG Mayes asked on 19 Nov for the vote to be delayed; county calendar still lists 9 Dec'],
     ['3 Dec 2026', 'Arizona Attorney General town hall in Cochise on the proposed SpaceX data centre (5:30–7 p.m. MST; 08:30 SGT 4 Dec)'],
-    ['1 Dec 2026', 'MSCI November 2026 index review effective'],
-    ['1 Dec 2026', 'FCC comments and petitions to deny due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313); oppositions due 8 Dec'],
     ['7 Dec 2026', 'FAA public comment period closes on the Starbase Starship programmatic EIS'],
     ['8 Dec 2026', 'FCC oppositions due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313)'],
     ['3 Dec 2026', 'Tesla annual meeting at Giga Texas (three ballot items, no SpaceX merger proposal; WSJ, 30 Nov: some involved had hoped for merger terms before the meeting)'],
