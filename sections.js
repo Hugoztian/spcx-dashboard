@@ -58,25 +58,23 @@ window.SPCX_SEC = {
     ['7 Oct 2026', 'Operations', 'Ship 40 arrived at the Port of Brownsville aboard the heavy-lift vessel Forte, 75 days after its Indian Ocean splashdown: the first flown Starship to return to Texas.', 'Corpus Christi Caller-Times, 9 Oct 2026 https://www.caller.com/story/news/local/texas/2026/10/09/spacex-starship-ship-40-recovered-starbase-port/92167239007/']
   ],
   next: [
-    ['5 Dec 2026', 'Falcon 9 NROL-132 (National Reconnaissance Office) from Vandenberg SLC-4E: Friday 4 Dec 12:02 p.m. PT (04:02 SGT 5 Dec; three-hour window), backup 5 Dec; slipped from 2 Dec and 3 Dec (SpaceX)'],
-    ['4 Dec 2026', 'Falcon 9 MDA CHORUS (MDA Space radar satellites, with ICEYE and SEOPS rideshares) from Cape Canaveral SLC-40, window 7:55 a.m. ET (20:55 SGT 4 Dec), backup 5 Dec (SpaceX)'],
+    ['5 Dec 2026', 'Falcon 9 NROL-132 (National Reconnaissance Office) from Vandenberg SLC-4E: Friday 4 Dec 12:02 p.m. PT (04:02 SGT 5 Dec; three-hour window), backup Saturday 5 Dec 11:48 p.m. PT (15:48 SGT 6 Dec); slipped from 2 Dec and 3 Dec (SpaceX)'],
+    ['4 Dec 2026', 'Falcon 9 MDA CHORUS (MDA Space radar satellites, with ICEYE and SEOPS rideshares) from Cape Canaveral SLC-40, window 7:55–8:24 a.m. ET (20:55 SGT 4 Dec), backup 5 Dec same window (SpaceX)'],
     ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
     ['8 Dec 2026', 'Lock-up: 180-day expiry, up to 797.6m Class A shares become eligible to sell (424(b)(4) schedule; first session to trade them per trackers may be 9 Dec)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
     ['14 Dec 2026', 'Russell US reconstitution effective (open; after the close on 11 Dec)'],
     ['11 Dec 2026', 'Nasdaq-100 reconstitution expected to be announced after the close'],
-    ['Dec 2026', 'Starship Flight 16 aimed for December (NSF 18 Oct) but unconfirmed: the 10 Dec slot dropped off the FAA planning deck (19/25 Nov) with no new date; may slip to early 2027. Ship 43 receiving engines (NSF 26 Nov); reports now point to Starbase Pad 2 rather than LC-39A; B23/S43'],
+    ['16 Dec 2026', 'Starship Flight 16 NET 16 Dec per the 3 Dec CADENA air-traffic planning deck (TeslaNorth); SpaceX has not announced a date or mission plan and it may slip. Earlier 10 Dec slot dropped off by 25 Nov; reports point to Starbase Pad 2; B23/S43'],
     ['Dec 2026', 'SpaceX’s newly issued Class A share for each active Trump Account due to be transferred “next month” (Musk on X, 26 Nov); share count not yet disclosed'],
     ['Jun 2027', 'Musk’s personal matching share per US child to be transferred when his lock-up expires (Musk on X, 26 Nov); he also pledged another share every year (27 Nov)'],
     ['Dec 2026', 'Shotwell gift shares (initial tranche of 2m+ pledged) due to be distributed to children\'s Trump accounts; watch for a Form 4 gift filing'],
     ['9 Dec 2026', 'Cochise County Planning & Zoning hearing on SpaceX Arizona AI campus special-use request (Willcox area; up to ~6 GW; SpaceX puts the campus at roughly US$50bn, 12 Nov). Arizona AG Mayes asked on 19 Nov for the vote to be delayed; county calendar still lists 9 Dec'],
-    ['3 Dec 2026', 'Arizona Attorney General town hall in Cochise on the proposed SpaceX data centre (5:30–7 p.m. MST; 08:30 SGT 4 Dec)'],
     ['7 Dec 2026', 'FAA public comment period closes on the Starbase Starship programmatic EIS'],
-    ['8 Dec 2026', 'FCC oppositions due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313); Frequency Forward and Ukrainian-American groups filed a petition to deny on 1 Dec'],
-    ['4 Dec 2026', 'Tesla annual meeting at Giga Texas, 3 Dec 3 p.m. CT (05:00 SGT 4 Dec): three ballot items, no SpaceX merger proposal; Bloomberg (2 Dec) says hopes of a merger update there have been “walked back”, though a deal “could come as soon as this month”'],
+    ['8 Dec 2026', 'FCC oppositions due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313); Frequency Forward and Ukrainian-American groups filed a petition to deny on 1 Dec; AT&T asked the FCC to scrutinise the deal (comments, 1 Dec)'],
     ['8 Dec 2026', 'Answers due to Senator Blumenthal (Permanent Subcommittee on Investigations) on seven Starlink/Starshield Ukraine questions (letter published 27 Nov)'],
     ['4 Jan 2027', 'Blumenthal subcommittee deadline for SpaceX to produce Starlink/Starshield records, or it will “consider alternative measures to obtain compliance”'],
-    ['Dec 2026', 'Possible SpaceX–Tesla merger announcement “as soon as December” (Bloomberg, 12 Nov; unconfirmed, could slip to early 2027). FT, 24 Nov: five-director special committees working toward a possible year-end deadline, not yet close to agreement']
+    ['25 Dec 2026', 'Possible SpaceX–Tesla merger announcement: committees aim to agree terms before Christmas (CNBC/Faber, 3 Dec; unconfirmed). Tesla chair Denholm at the 3 Dec annual meeting: “we have not yet reached agreement and we cannot guarantee that we will”']
   ],
   /* 1) Starlink */
   countries: [
