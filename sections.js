@@ -58,14 +58,13 @@ window.SPCX_SEC = {
     ['7 Oct 2026', 'Operations', 'Ship 40 arrived at the Port of Brownsville aboard the heavy-lift vessel Forte, 75 days after its Indian Ocean splashdown: the first flown Starship to return to Texas.', 'Corpus Christi Caller-Times, 9 Oct 2026 https://www.caller.com/story/news/local/texas/2026/10/09/spacex-starship-ship-40-recovered-starbase-port/92167239007/']
   ],
   next: [
-    ['6 Dec 2026', 'Falcon 9 NROL-132 (National Reconnaissance Office) from Vandenberg SLC-4E: Saturday 5 Dec 11:48 a.m. PT (03:48 SGT 6 Dec; three-hour window), backup Sunday 6 Dec 11:34 a.m. PT (03:34 SGT 7 Dec); earlier windows scrubbed for weather (SpaceX, Vandenberg)'],
     ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
     ['8 Dec 2026', 'Lock-up: 180-day expiry, up to 797.6m Class A shares become eligible to sell (424(b)(4) schedule; first session to trade them per trackers may be 9 Dec)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
     ['14 Dec 2026', 'Russell US reconstitution effective (open; after the close on 11 Dec)'],
     ['11 Dec 2026', 'Nasdaq-100 reconstitution expected to be announced after the close'],
-    ['16 Dec 2026', 'Starship Flight 16 NET 16 Dec per the 3 Dec CADENA air-traffic planning deck (TeslaNorth); SpaceX has not announced a date or mission plan. Ship 43 moved to Massey’s for static fire 3–4 Dec; B23 static fire still pending and NSF (3 Dec) says a slip into early 2027 cannot be ruled out; reports point to Starbase Pad 2'],
-    ['Dec 2026', 'SpaceX’s newly issued Class A share for each active Trump Account due to be transferred “next month” (Musk on X, 26 Nov); share count not yet disclosed'],
+    ['16 Dec 2026', 'Starship Flight 16 NET 16 Dec per the 3 Dec CADENA air-traffic planning deck (TeslaNorth); SpaceX has not announced a date or mission plan. Ship 43 completed deorbit-burn and six-engine static fires on 5 Dec (US); B23 static fire and FAA licence modification still pending (as of 7 Dec); NSF (3 Dec) said a slip into early 2027 could not be ruled out; reports point to Starbase Pad 2'],
+    ['Dec 2026', 'SpaceX’s newly issued Class A share for each active Trump Account: Musk hopes to distribute the first shares “within a week or so” (X, 06:36 SGT 7 Dec; earlier “next month”, 26 Nov); share count not yet disclosed'],
     ['Jun 2027', 'Musk’s personal matching share per US child to be transferred when his lock-up expires (Musk on X, 26 Nov); he also pledged another share every year (27 Nov)'],
     ['Dec 2026', 'Shotwell gift shares (initial tranche of 2m+ pledged) due to be distributed to children\'s Trump accounts; watch for a Form 4 gift filing'],
     ['9 Dec 2026', 'Cochise County Planning & Zoning hearing on SpaceX Arizona AI campus special-use request (Willcox area; up to ~6 GW; SpaceX puts the campus at roughly US$50bn, 12 Nov). Arizona AG Mayes asked on 19 Nov for the vote to be delayed; county calendar still lists 9 Dec'],
