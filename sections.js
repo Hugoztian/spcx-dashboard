@@ -59,20 +59,18 @@ window.SPCX_SEC = {
   ],
   next: [
     ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
-    ['8 Dec 2026', 'Lock-up: 180-day expiry, up to 797.6m Class A shares become eligible to sell (424(b)(4) schedule; first session to trade them per trackers may be 9 Dec)'],
+    ['8 Dec 2026', 'Lock-up: final 180-day tranche, up to 797.6m Class A shares, frees after the 8 Dec US close (424(b)(4) schedule; first session to trade them 9 Dec US)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
     ['14 Dec 2026', 'Russell US reconstitution effective (open; after the close on 11 Dec)'],
     ['11 Dec 2026', 'Nasdaq-100 reconstitution expected to be announced after the close'],
-    ['16 Dec 2026', 'Starship Flight 16 NET 16 Dec per the 3 Dec CADENA air-traffic planning deck (TeslaNorth); SpaceX has not announced a date or mission plan. Ship 43 completed deorbit-burn and six-engine static fires on 5 Dec (US); B23 static fire and FAA licence modification still pending (as of 7 Dec); NSF (3 Dec) said a slip into early 2027 could not be ruled out; reports point to Starbase Pad 2'],
+    ['16 Dec 2026', 'Starship Flight 16 NET 16 Dec per the 3 Dec CADENA air-traffic planning deck (TeslaNorth); SpaceX has not announced a date or mission plan. Ship 43 completed deorbit-burn and six-engine static fires on 5 Dec (US); B23 static fire and FAA licence modification still pending (as of 8 Dec; Starship Desk model 20 Dec best case / 1 Jan 2027 typical, not a SpaceX date); NSF (3 Dec) said a slip into early 2027 could not be ruled out; reports point to Starbase Pad 2'],
     ['Dec 2026', 'SpaceX’s newly issued Class A share for each active Trump Account: Musk hopes to distribute the first shares “within a week or so” (X, 06:36 SGT 7 Dec; earlier “next month”, 26 Nov); share count not yet disclosed'],
     ['Jun 2027', 'Musk’s personal matching share per US child to be transferred when his lock-up expires (Musk on X, 26 Nov); he also pledged another share every year (27 Nov)'],
     ['Dec 2026', 'Shotwell gift shares (initial tranche of 2m+ pledged) due to be distributed to children\'s Trump accounts; watch for a Form 4 gift filing'],
-    ['9 Dec 2026', 'Cochise County Planning & Zoning hearing on SpaceX Arizona AI campus special-use request (Willcox area; up to ~6 GW; SpaceX puts the campus at roughly US$50bn, 12 Nov). Arizona AG Mayes asked on 19 Nov for the vote to be delayed; county calendar still lists 9 Dec'],
-    ['7 Dec 2026', 'FAA public comment period closes on the Starbase Starship programmatic EIS'],
+    ['9 Dec 2026', 'Cochise County Planning & Zoning hearing (2 p.m. MST, 05:00 SGT 10 Dec) on SpaceX Arizona AI campus special-use request SU26-22 (Willcox area; up to ~6 GW; SpaceX puts the campus at roughly US$50bn, 12 Nov). SpaceX enlarged the site to ~1,351 acres on 7 Dec (KJZZ); staff recommend approval with 13 conditions; Arizona AG Mayes asked on 19 Nov for a delay'],
     ['8 Dec 2026', 'FCC oppositions due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313); Frequency Forward and Ukrainian-American groups filed a petition to deny on 1 Dec; AT&T asked the FCC to scrutinise the deal (comments, 1 Dec)'],
     ['8 Dec 2026', 'Answers due to Senator Blumenthal (Permanent Subcommittee on Investigations) on seven Starlink/Starshield Ukraine questions (letter published 27 Nov)'],
-    ['4 Jan 2027', 'Blumenthal subcommittee deadline for SpaceX to produce Starlink/Starshield records, or it will “consider alternative measures to obtain compliance”'],
-    ['25 Dec 2026', 'Possible SpaceX–Tesla merger announcement: committees aim to agree terms before Christmas (CNBC/Faber, 3 Dec; unconfirmed). Tesla chair Denholm at the 3 Dec annual meeting: “we have not yet reached agreement and we cannot guarantee that we will”']
+    ['4 Jan 2027', 'Blumenthal subcommittee deadline for SpaceX to produce Starlink/Starshield records, or it will “consider alternative measures to obtain compliance”']
   ],
   /* 1) Starlink */
   countries: [
