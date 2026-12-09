@@ -60,7 +60,8 @@ window.SPCX_SEC = {
   next: [
     ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
     ['15 Dec 2026', 'FCC replies due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313; petitions to deny were due 1 Dec, oppositions 8 Dec)'],
-    ['Jan 2027', 'First Starship launch from Cape Canaveral (LC-39A): Musk on X (08:42 SGT 8 Dec) “next month”; no SpaceX date; Super Heavy shipping to KSC by barge'],
+    ['Jan 2027', 'First Starship launch from Cape Canaveral (LC-39A): Musk on X (08:42 SGT 8 Dec) “next month”; KSC Director Brian Hughes (9 Dec US) says a late-January launch is possible if the next Texas launch goes well, with the booster due at KSC this weekend; no SpaceX date'],
+    ['10 Dec 2026', 'Falcon 9 NROL-53 for the NRO from Vandenberg SLC-4E: 80-minute window opens 22:00 SGT 10 Dec (6:00 a.m. PT); backup 11 Dec same time (SpaceX)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
     ['14 Dec 2026', 'Russell US reconstitution effective (open; after the close on 11 Dec)'],
     ['11 Dec 2026', 'Nasdaq-100 reconstitution expected to be announced after the close'],
