@@ -58,10 +58,12 @@ window.SPCX_SEC = {
     ['7 Oct 2026', 'Operations', 'Ship 40 arrived at the Port of Brownsville aboard the heavy-lift vessel Forte, 75 days after its Indian Ocean splashdown: the first flown Starship to return to Texas.', 'Corpus Christi Caller-Times, 9 Oct 2026 https://www.caller.com/story/news/local/texas/2026/10/09/spacex-starship-ship-40-recovered-starbase-port/92167239007/']
   ],
   next: [
-    ['9 Dec 2026', 'Starbase City Commission public hearing on SpaceX gas-fired power plant and super-compute facility tax abatement and development agreement (est. US$24bn initial phases)'],
     ['15 Dec 2026', 'FCC replies due on SpaceX’s Grain 800 MHz licence transfer (WT Docket 26-313; petitions to deny were due 1 Dec, oppositions 8 Dec)'],
     ['Jan 2027', 'First Starship launch from Cape Canaveral (LC-39A): Musk on X (08:42 SGT 8 Dec) “next month”; KSC Director Brian Hughes (9 Dec US) says a late-January launch is possible if the next Texas launch goes well, with the booster due at KSC this weekend; no SpaceX date'],
-    ['10 Dec 2026', 'Falcon 9 NROL-53 for the NRO from Vandenberg SLC-4E: 80-minute window opens 22:00 SGT 10 Dec (6:00 a.m. PT); backup 11 Dec same time (SpaceX)'],
+    ['11 Dec 2026', 'Falcon 9 NROL-53 for the NRO from Vandenberg SLC-4E (re-targeted after the 10 Dec scrub for a vessel in the keep-out zone): 80-minute window opens 6:00 a.m. PT = 22:00 SGT 11 Dec; backup 12 Dec same time (SpaceX)'],
+    ['11 Dec 2026', 'Texas Parks and Wildlife Commission meeting to receive an update on SpaceX’s offer to buy about 1,300 acres around Boca Chica State Park; no vote planned (Texas Public Radio, 10 Dec)'],
+    ['13 Dec 2026', 'Falcon 9 USSF-321 from Vandenberg SLC-4E: window 19:11–23:11 ET 13 Dec (SpaceX launch schedule)'],
+    ['24 Dec 2026', 'Deadline (15 days after the 9 Dec vote) to appeal the Cochise County Planning & Zoning approval of SpaceX’s Colossus 3 permit to the Board of Supervisors; SpaceX still needs a county development agreement and building permit (Tucson Daily Brief)'],
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
     ['14 Dec 2026', 'Russell US reconstitution effective (open; after the close on 11 Dec)'],
     ['11 Dec 2026', 'Nasdaq-100 reconstitution expected to be announced after the close'],
@@ -69,7 +71,6 @@ window.SPCX_SEC = {
     ['Dec 2026', 'SpaceX’s newly issued Class A share for each active Trump Account: Musk hopes to distribute the first shares “within a week or so” (X, 06:36 SGT 7 Dec; earlier “next month”, 26 Nov); share count not yet disclosed'],
     ['Jun 2027', 'Musk’s personal matching share per US child to be transferred when his lock-up expires (Musk on X, 26 Nov); he also pledged another share every year (27 Nov)'],
     ['Dec 2026', 'Shotwell gift shares (initial tranche of 2m+ pledged) due to be distributed to children\'s Trump accounts; watch for a Form 4 gift filing'],
-    ['10 Dec 2026', 'Cochise County Planning & Zoning hearing (2 p.m. MST 9 Dec = 05:00 SGT 10 Dec) on SpaceX Arizona AI campus special-use request SU26-22 (Willcox area; up to ~6 GW; SpaceX puts the campus at roughly US$50bn, 12 Nov). SpaceX enlarged the site to ~1,351 acres on 7 Dec (KJZZ); staff recommend approval with 13 conditions; Arizona AG Mayes asked on 19 Nov for a delay'],
     ['4 Jan 2027', 'Blumenthal subcommittee deadline for SpaceX to produce Starlink/Starshield records, or it will “consider alternative measures to obtain compliance”']
   ],
   /* 1) Starlink */
