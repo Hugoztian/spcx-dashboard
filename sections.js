@@ -67,10 +67,10 @@ window.SPCX_SEC = {
     ['21 Dec 2026', 'Nasdaq-100 annual reconstitution effective (open)'],
     ['14 Dec 2026', 'Russell US reconstitution effective (open; after the close on 11 Dec)'],
     ['11 Dec 2026', 'Nasdaq-100 reconstitution expected to be announced after the close'],
-    ['16 Dec 2026', 'Starship Flight 16 NET 16 Dec per the 3 Dec CADENA air-traffic planning deck (TeslaNorth); SpaceX has not announced a date or mission plan. Ship 43 completed deorbit-burn and six-engine static fires on 5 Dec (US); Booster 23 rolling to Pad 2 for its 33-engine static fire (rollout window 23:59 8 Dec–04:00 9 Dec CT, NSF via Starship Desk); FAA licence modification still pending (Starship Desk model 20 Dec best case, not a SpaceX date)'],
+    ['20 Dec 2026', 'Starship Flight 16 NET 20 Dec (SpaceNotices, 11 Dec: Hawaii airspace notice replaced; FAA-hosted notice covers 20–27 Dec); SpaceX has not announced a date. Booster 23 completed its 33-engine static fire on 11 Dec (US); Ship 43 static-fired on 5 Dec'],
     ['Dec 2026', 'SpaceX’s newly issued Class A share for each active Trump Account: Musk hopes to distribute the first shares “within a week or so” (X, 06:36 SGT 7 Dec; earlier “next month”, 26 Nov); share count not yet disclosed'],
     ['Jun 2027', 'Musk’s personal matching share per US child to be transferred when his lock-up expires (Musk on X, 26 Nov); he also pledged another share every year (27 Nov)'],
-    ['Dec 2026', 'Shotwell gift shares (initial tranche of 2m+ pledged) due to be distributed to children\'s Trump accounts; watch for a Form 4 gift filing'],
+    ['Dec 2026', 'Shotwell gift shares (2m+ pledged) began arriving in children\'s Trump Accounts on 10 Dec (Shotwell on X); watch for a Form 4 gift filing'],
     ['4 Jan 2027', 'Blumenthal subcommittee deadline for SpaceX to produce Starlink/Starshield records, or it will “consider alternative measures to obtain compliance”']
   ],
   /* 1) Starlink */
